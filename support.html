@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>技术支持 · 24小时拼图</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+    line-height: 1.7;
+    color: #1c1c1e;
+    background: #fafafa;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #f2f2f7; background: #000; }
+    a { color: #0a84ff; }
+    hr { border-color: #2c2c2e; }
+    .faq { background: #1c1c1e; }
+  }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 20px; margin-top: 36px; }
+  .meta { color: #8e8e93; font-size: 14px; margin-bottom: 32px; }
+  .faq {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px 24px;
+    margin-bottom: 12px;
+  }
+  .faq h3 { margin: 0 0 8px 0; font-size: 16px; }
+  .faq p { margin: 0; color: #48484a; }
+  @media (prefers-color-scheme: dark) {
+    .faq p { color: #aeaeb2; }
+  }
+  hr { border: 0; border-top: 1px solid #e5e5ea; margin: 40px 0; }
+  a { color: #007aff; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<h1>技术支持</h1>
+<p class="meta">24小时拼图 · TimeMaster</p>
+
+<p>感谢使用「24小时拼图」。如果你遇到问题、发现 bug 或有功能建议，可以通过邮件联系我们。我们会在 3 个工作日内回复。</p>
+
+<h2>联系方式</h2>
+<ul>
+  <li>邮箱：<a href="mailto:rshaffer9@hawkmail.hccfl.edu">rshaffer9@hawkmail.hccfl.edu</a></li>
+</ul>
+
+<h2>常见问题</h2>
+
+<div class="faq">
+  <h3>Q：为什么位置权限需要「始终允许」？</h3>
+  <p>场景识别（家 / 公司 / 通勤）依赖 iOS 的地理围栏机制，必须在后台运行。只选「使用期间」时，App 回到后台就无法检测你离开家、进入公司这类场景切换，会遗漏大段时间数据。</p>
+</div>
+
+<div class="faq">
+  <h3>Q：App 会记录我去过哪些地方吗？</h3>
+  <p>不会。App 只比对你当前位置是否在你手动设置的「家」或「公司」围栏内，不记录原始 GPS 轨迹，也不上传任何位置数据。详见<a href="./privacy.html">隐私政策</a>。</p>
+</div>
+
+<div class="faq">
+  <h3>Q：屏幕时间显示的是什么？</h3>
+  <p>当前 TestFlight 版本通过 iOS 系统通知监听屏幕亮/灭事件，统计每日屏幕总时长，但不识别具体使用了哪个 App。如果想看 App 使用分类（工作/娱乐/社交等），请等待正式版上线。</p>
+</div>
+
+<div class="faq">
+  <h3>Q：睡眠数据从哪里来？</h3>
+  <p>从 iOS「健康」App 中读取（需要你授权「睡眠分析」读取权限）。如果你没有戴 Apple Watch、也没有使用其他睡眠追踪设备，「健康」App 本身没有睡眠数据，24小时拼图也无法显示睡眠时段。</p>
+</div>
+
+<div class="faq">
+  <h3>Q：我想删除所有数据怎么办？</h3>
+  <p>直接卸载 App 即可。本 App 不使用云端账号，所有数据仅存在你的设备上，卸载后彻底清除，无任何残留。</p>
+</div>
+
+<div class="faq">
+  <h3>Q：能在 iPad / Mac 上用吗?</h3>
+  <p>当前版本仅支持 iPhone（iOS 26+）与 Apple Watch（watchOS 26+）。iPad 暂未适配。</p>
+</div>
+
+<hr>
+<p><a href="./index.html">返回首页</a> · <a href="./privacy.html">隐私政策</a></p>
+
+</body>
+</html>
